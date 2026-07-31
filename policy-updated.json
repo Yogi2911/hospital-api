@@ -1,0 +1,73 @@
+{
+    "eTag":  null,
+    "id":  "/subscriptions/5be40027-2993-4ba7-871d-9270c5b4e3ca/resourceGroups/Task-26/providers/Microsoft.RecoveryServices/vaults/hospital-rsv/backupPolicies/DefaultPolicy",
+    "location":  null,
+    "name":  "DefaultPolicy",
+    "properties":  {
+                       "backupManagementType":  "AzureIaasVM",
+                       "instantRpDetails":  {
+                                                "azureBackupRgNamePrefix":  null,
+                                                "azureBackupRgNameSuffix":  null
+                                            },
+                       "instantRpRetentionRangeInDays":  2,
+                       "policyType":  "V1",
+                       "protectedItemsCount":  0,
+                       "resourceGuardOperationRequests":  null,
+                       "retentionPolicy":  {
+                                               "dailySchedule":  {
+                                                                     "retentionDuration":  {
+                                                                                               "count":  30,
+                                                                                               "durationType":  "Days"
+                                                                                           },
+                                                                     "retentionTimes":  [
+                                                                                            "2026-07-30T15:30:00+00:00"
+                                                                                        ]
+                                                                 },
+                                               "monthlySchedule":  {
+                                                                       "daysOfTheMonth":  [
+                                                                                              {
+                                                                                                  "isLast":  false,
+                                                                                                  "date":  1
+                                                                                              }
+                                                                                          ],
+                                                                       "retentionTimes":  [
+                                                                                              "2026-07-30T15:30:00+00:00"
+                                                                                          ],
+                                                                       "retentionDuration":  {
+                                                                                                 "count":  12,
+                                                                                                 "durationType":  "Months"
+                                                                                             }
+                                                                   },
+                                               "retentionPolicyType":  "LongTermRetentionPolicy",
+                                               "weeklySchedule":  {
+                                                                      "daysOfTheWeek":  [
+                                                                                            "Sunday"
+                                                                                        ],
+                                                                      "retentionTimes":  [
+                                                                                             "2026-07-30T15:30:00+00:00"
+                                                                                         ],
+                                                                      "retentionDuration":  {
+                                                                                                "count":  12,
+                                                                                                "durationType":  "Weeks"
+                                                                                            }
+                                                                  },
+                                               "yearlySchedule":  null
+                                           },
+                       "schedulePolicy":  {
+                                              "hourlySchedule":  null,
+                                              "schedulePolicyType":  "SimpleSchedulePolicy",
+                                              "scheduleRunDays":  null,
+                                              "scheduleRunFrequency":  "Daily",
+                                              "scheduleRunTimes":  [
+                                                                       "2026-07-30T15:30:00+00:00"
+                                                                   ],
+                                              "scheduleWeeklyFrequency":  0
+                                          },
+                       "snapshotConsistencyType":  null,
+                       "tieringPolicy":  null,
+                       "timeZone":  "UTC"
+                   },
+    "resourceGroup":  "Task-26",
+    "tags":  null,
+    "type":  "Microsoft.RecoveryServices/vaults/backupPolicies"
+}
