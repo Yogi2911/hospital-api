@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
       - name: hospital-api
-        image: hospcr.azurecr.io/hospital:v1
+        image: hospcr26.azurecr.io/hospital:v1
         ports:
         - containerPort: 8000
